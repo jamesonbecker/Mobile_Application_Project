@@ -1,0 +1,56 @@
+<resources>
+    <string name="app_name">Vacation Planner</string>
+
+    <string name="vacation_title">Vacation Title</string>
+    <string name="add_vacation">Add Vacation</string>
+    <string name="edit_vacation">Edit Vacation</string>
+    <string name="delete_vacation">Delete Vacation</string>
+    <string name="save_vacation">Save Vacation</string>
+    <string name="vacation_deleted">Vacation deleted.</string>
+    <string name="vacation_added">Vacation added.</string>
+    <string name="vacation_updated">Vacation updated.</string>
+    <string name="vacation_hint">Vacation</string>
+    <string name="add_vacation_fab">Add Vacation FAB</string>
+    <string name="save_vacation_fab">Save Vacation FAB</string>
+    <string name="vacation_details">Vacation Details</string>
+    <string name="new_vacation">New Vacation?</string>
+    <string name="delete_vacation_confirm">Delete Vacation?</string>
+    <string name="edit_date_vacation_fab">Edit Vacation Dates FAB</string>
+    <string name="vacation_information">You can edit these fields and also enable notifications by tapping on vacation from main screen.</string>
+    <string name="plan_vacation">Plan Vacation</string>
+
+    <string name="excursion_title">Excursion Title</string>
+    <string name="add_excursion">Add Excursion</string>
+    <string name="edit_excursion">Edit Excursion</string>
+    <string name="delete_excursion">Delete Excursion</string>
+    <string name="save_excursion">Save Excursion</string>
+    <string name="excursion_deleted">Excursion deleted.</string>
+    <string name="excursion_added">Excursion added.</string>
+    <string name="excursion_updated">Excursion updated.</string>
+    <string name="excursion_hint">Excursion</string>
+    <string name="add_excursion_fab">Add Excursion Floating Action Button</string>
+    <string name="save_excursion_fab">Save Excursion Floating Action Button</string>
+    <string name="excursion_details">Excursion Details</string>
+    <string name="new_excursion">New Excursion?</string>
+    <string name="delete_excursion_confirm">Delete Excursion?</string>
+    <string name="edit_date_excursion_fab">Edit Date Excursion Date FAB</string>
+    <string name="excursion_information">You can edit these fields and also enable notifications by tapping on the excursion from the vacation details screen.</string>
+
+    <string name="staying">Name of hotel or place you will be staying?</string>
+    <string name="select_dates">Select Dates</string>
+    <string name="startDate">Start Date</string>
+    <string name="endDate">End Date</string>
+    <string name="add">Add</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="update">Update</string>
+    <string name="create">Create</string>
+    <string name="cancel">Cancel</string>
+    <string name="undo">Undo</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="notify">Notify</string>
+    <string name="share">Share</string>
+    <string name="allow_notifications">Enable Date Notifications</string>
+
+</resources>

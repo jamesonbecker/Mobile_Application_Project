@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="ExtendedFAB">
+        <item name="android:backgroundTint">@color/colorPrimaryDark</item>
+        <item name="android:textColor">@color/light_purple</item>
+    </style>
+
+    <style name="FAB">
+        <item name="backgroundTint">@color/colorPrimaryDark</item>
+    </style>
+
+</resources>

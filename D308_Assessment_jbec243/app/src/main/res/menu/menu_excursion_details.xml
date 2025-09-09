@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/excursion_save"
+        android:title="@string/save_excursion" />
+    <item
+        android:id="@+id/excursion_delete"
+        android:title="@string/delete_excursion" />
+
+</menu>

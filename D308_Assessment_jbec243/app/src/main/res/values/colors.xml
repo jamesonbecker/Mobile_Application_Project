@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#73648A</color>
+    <color name="colorPrimaryDark">#514661</color>
+    <color name="colorAccent">#45c0be</color>
+    <color name="white">#f6f6f7</color>
+    <color name="light_purple">#d1c4e5</color>
+    <color name="dark">#221e29</color>
+    <color name="royal">#6539a8</color>
+</resources>
